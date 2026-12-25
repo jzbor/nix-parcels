@@ -2,11 +2,11 @@
   "nodes": {
     "cf": {
       "locked": {
-        "lastModified": 1791144882,
-        "narHash": "sha256-XQaJj4oi+iN+6MgnYZzkIAFX1NmT1ZzPETSul5gHLPs=",
+        "lastModified": 1798233619,
+        "narHash": "sha256-tHcyZKZeB+N1L29c2VQkFNgJ1iy8R9p3XM/9yYHQ004=",
         "owner": "jzbor",
         "repo": "cornflakes",
-        "rev": "915033ba33142d1a6caabb79fb4edf4532cb6871",
+        "rev": "4dce541e060ca4bd6dded9f8fceddbfb8a16ba21",
         "type": "github"
       },
       "original": {
@@ -33,11 +33,11 @@
     "heretic-lisp": {
       "flake": false,
       "locked": {
-        "lastModified": 1795610886,
-        "narHash": "sha256-sQ0JLhGHnVipDD4Yo5rljT4ZqKnTlnIA8VF+yowI1h8=",
+        "lastModified": 1798211442,
+        "narHash": "sha256-N+CI74w0Atq7kMrcUFOvwbH9QbClAaHYxMiXCucPk1I=",
         "ref": "refs/heads/main",
-        "rev": "5004200a754804d709079a2e11dae60e53c60011",
-        "revCount": 150,
+        "rev": "819de548b5bed99947daf00399315cbac62c34d8",
+        "revCount": 162,
         "type": "git",
         "url": "https://codeberg.org/jzbor/heretic-lisp"
       },
